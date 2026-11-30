@@ -84,5 +84,10 @@ residents. A Tijara POS key does not work in Tijara HMS.
 
 ## Help
 
-Email **raoahsan110@gmail.com** with your version (**Settings → About Tijara HMS**) and what
-happened.
+In the app, open **Settings → About Tijara HMS → Save support file** and send the file to
+**raoahsan110@gmail.com**. It contains the app version and log files, never residents, money,
+backups or passwords.
+
+Forgot the owner's password? On the sign-in screen click **Forgot password?** and type the recovery
+code you wrote down. Lost that too? Click **Lost the recovery code too?** and send the PC ID shown
+there to the same address for a reset key.
